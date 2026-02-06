@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Example</title>
+    <style>
+        .container{
+            background-color: lightblue;
+            padding: 20px;
+            text-align: center;
+        }
+        h1{
+            color: darkblue;
+        }
+        p{
+            font-size: 18px;
+            color: black;
+        }
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+</style>
+</head>
+<body>
+    <div class="container"></div>
+    <h1> Hello Welcome to my page</h1>
+    <p id="text1">hello welcome to my first mini project.i'm so nervous and depressed but i can do it!</p>
+    <button onclick="changeText()">Click Me!</button>
+    </div>
+    <script>
+     function changeText(){  
+
+        let para =document.getElementById("text1");
+        para.innerHTML = "js is easy ";
+      if(para.innerHTML ==="original text")
+      {
+        para.innerHTML ="js is easy";
+        para.style.color ="red";
+
+      }
+      else{
+        para.innerHTML ="original text";
+        para.style.color ="blue";
+      }
+    
+     }
+    </script>
+</body>
+</html>
